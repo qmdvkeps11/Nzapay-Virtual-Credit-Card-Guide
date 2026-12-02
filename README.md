@@ -66,7 +66,7 @@ Nzapay 虚拟信用卡为有海外支付需求的用户提供了另一种支付�
 5. **获取卡片信息：** 开卡成功后查看卡号、有效期及 CVV。
 6. **开始消费：** 在支持对应卡片的海外平台填写支付信息。
 
-**注册链接：** [立即注册 Nzapay 虚拟信用卡](https://www.nzapay.com/start?partner_code=104780094910139317379)
+**注册链接：** [立即注册 Nzapay 虚拟信用卡](https://www.nzapay.com/start?partner_code=45346456475375775)
 
 ## 六、如何减少海外虚拟卡支付失败？
 
@@ -91,5 +91,5 @@ Nzapay 还提供邀请推广机制，邀请好友注册并消费，可根据平�
 
 **3 USDT 开卡｜0 月费｜2% 充值费率｜Visa / Mastercard 双卡选择**
 
-👉 [访问 Nzapay 官方网站，申请虚拟信用卡](https://www.nzapay.com/start?partner_code=104780094910139317379)
+👉 [访问 Nzapay 官方网站，申请虚拟信用卡](https://www.nzapay.com/start?partner_code=45346456475375775)
 
